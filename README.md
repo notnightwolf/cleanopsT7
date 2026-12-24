@@ -1,33 +1,34 @@
 # Clean Ops T7
 
-A Patch for Call of Duty: Black Ops 3 - Multiplayer (Steam)
+A patch for the Multiplayer of Call of Duty: Black Ops III (Steam). It also runs in Zombies and Campaign.
 
-This patch ensures that any previously identified cheaters are automatically removed from multiplayer matches whenever a player with the patch installed joins or plays a game, maintaining a cheat-free environment.
-
-This Patch also fixes most known Exploits and also includes a few bugfixes.
+Clean Ops protects you from exploits, removes known cheaters from public matches, and lets players host public lobbies themselves.
 
 Please be aware that Clean Ops T7 is not an open source tool.
 
-Join our [Discord](https://discord.gg/3hR2ffzhfV) for support and more information!
+Visit our website [cleanops.dev](https://cleanops.dev), or join our [Discord](https://discord.gg/3hR2ffzhfV) for support and more information!
 
 ## Features
 
-- [P2P Hosting](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#host-your-own-session-p2p)
-- [IP-Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#ip-spoofing)
-- [Patches most known exploits](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#exploit-patching)
-- [Disconnects previously identified cheaters](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#automatic-cheater-removal)
-- [Fixes FPS-Issues](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#performance-fixes)
-- [Server-Browser](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#sessions---tab)
-- [Report System](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-settings)
-- Some Quality of Life features - ["Tools" Tab](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#tools---tab)
+- [P2P Hosting](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#p2p-hosting): host public lobbies on your own PC, every player can join
+- [Session Browser](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#sessions): find official servers and P2P lobbies, join with one click
+- [Automatic Cheater Removal](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#automatic-cheater-removal): removes confirmed cheaters from public matches
+- [Exploit Patching](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#exploit-patching): blocks known exploits that crash, kick or attack you
+- [IP-Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#ip-spoofing): hides your IP address from other players
+- [Report System](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#reporting-a-player): report cheaters while you play
+- [Join Approval](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#join-requests): decide who gets into your party and lobby
+- [Stats Protection](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#stats-protection): a malicious host can't ruin your stats
+- [Performance Fixes](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information#performance-fixes): fixes FPS drops of the game
+- [More tools](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#tools): FOV, Black Market, Custom Games, Theater and Profile Snapshot
+- Full controller support
 
 ## Windows & Linux Installation
 
-- Download the `d3d11.dll` [here](https://raw.githubusercontent.com/notnightwolf/cleanopsT7/main/d3d11.dll).
-- Move the `d3d11.dll` into your Black Ops 3 directory (usually located in `C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III)`.
+- Download the `d3d11.dll` from [cleanops.dev](https://cleanops.dev) or [directly from GitHub](https://raw.githubusercontent.com/notnightwolf/cleanopsT7/main/d3d11.dll).
+- Move the `d3d11.dll` into your Black Ops 3 directory (usually located in `C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III`).
   
   <sub>Tip: Right-click the game in Steam > Manage > Browse local files.</sub>
-- Launch the game through **Steam** as you normally would.
+- Launch the game through **Steam** as you normally would. The Clean Ops menu opens by itself, later you open it with `Insert`. Updates install themselves at the start.
 
   - **Linux Note:** If Clean Ops doesn't load, set your Steam Launch Options to: 
   `WINEDLLOVERRIDES="d3d11=n,b" %command%`.
@@ -38,20 +39,21 @@ Join our [Discord](https://discord.gg/3hR2ffzhfV) for support and more informati
 
 If you need to disable Clean Ops or remove it entirely:
 
--  **Temporary Disable (Vanilla Mode):** Hold the **Shift** key immediately after launching the game through Steam. Continue holding it until a popup appears; Clean Ops will not load for that session.
+-  **Temporary Disable (Vanilla Mode):** Hold the **Shift** key right after you start the game through Steam, until a message about Vanilla Mode appears. Clean Ops isn't loaded for this session, so you aren't protected.
 
--   **Via the Clean Ops In-Game UI:** Launch Black Ops 3, open the Clean Ops UI, go to [`Settings -> System`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system), and click the "Delete Clean Ops" button.
+-  **Disable:** While the game is **not** running, rename the `d3d11.dll` in your game folder, for example to `d3d11.dll.disabled`. Name it `d3d11.dll` again to turn Clean Ops back on.
 
 -  **Manual Removal:** While Call of Duty: Black Ops 3 is **not** running, navigate to your game's root directory (e.g., `C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III`) and delete the `d3d11.dll` file.
 
-    - **Note:** The Clean Ops folder will stay in your game directory but won't do anything without the `d3d11.dll`.
+    - **Note:** The `cleanops` folder with your settings and logs stays there. It does nothing without the `d3d11.dll`, you can delete it too.
 
 ## Documentation
-View the full documentation _(Work in Progress)_ for the cleanopsT7 Patch on this repo's [Wiki Page](https://github.com/notnightwolf/cleanopsT7/wiki).
 
-## FAQ
+- [The Clean Ops Menu](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface): every tab and setting explained
+- [About Clean Ops](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information): what it does and how it protects you
+- [Frequently Asked Questions](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions): help with problems, reports and bans
 
-Find answers to common questions and solutions for issues related to the Clean Ops T7 patch on our GitHub Wiki's [FAQ](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions)
+[Terms of Service](https://cleanops.dev/documents/tos.html) and [Privacy Policy](https://cleanops.dev/documents/gdpr.html)
 
 ## Credits
 - boat
